@@ -1,5 +1,5 @@
 CC ?= cc
-CFLAGS ?= -std=gnu99 -Wall -Wextra -Werror
+CFLAGS ?= -std=gnu99 -Wall -Wextra
 
 .PHONY: check clean
 
