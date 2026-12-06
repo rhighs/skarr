@@ -1,10 +1,3 @@
-// Author: 
-//     Roberto Montalti 2023
-//
-// File:
-//     skarr.c
-//
-
 #include "skarr.h"
 
 #include <stdlib.h>

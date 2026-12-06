@@ -18,3 +18,17 @@ int main(void) {
     return 0;
 }
 ```
+
+API, all taking a pointer to the array variable:
+
+- `skarr_create(dst, size, n)` creates an array of `size`-byte elements with room for `n` of them (4 when `n` is 0).
+- `skarr_push(arr, value)` appends a value, growing the array when needed.
+- `skarr_pop(arr)` removes and returns the last element.
+- `skarr_size(arr)` returns the number of elements.
+- `skarr_capacity(arr)` returns the allocated bytes.
+- `skarr_clear(arr)` removes all elements, keeps the memory and zeroes it.
+- `skarr_erase(arr)` removes all elements and leaves the memory untouched.
+- `skarr_reset(arr)` removes all elements and frees the allocated memory.
+- `skarr_free(arr)` frees the whole array.
+
+Run the tests with `make check`.
