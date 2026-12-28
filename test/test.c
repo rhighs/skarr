@@ -19,6 +19,14 @@ int main(void) {
     skarr_erase(&arr);
     assert(skarr_size(&arr) == 0);
 
+    skarr_push(&arr, 1.0);
+    skarr_reset(&arr);
+    assert(skarr_size(&arr) == 0);
+    assert(skarr_capacity(&arr) == 0);
+    for (int i = 0; i < 1000; i++) skarr_push(&arr, (double)i);
+    assert(skarr_size(&arr) == 1000);
+    for (int i = 0; i < 1000; i++) assert(arr[i] == (double)i);
+
     skarr_free(&arr);
     return 0;
 }
