@@ -1,6 +1,6 @@
-### Dynamic array library
+# skarr
 
-A simple dynamic array library made as an experiment after lurking through @antirez's [sds](https://github.com/antirez/sds)
+A simple dynamic array library in C, made as an experiment after lurking through @antirez's [sds](https://github.com/antirez/sds)
 
 Example usage:
 ```c
